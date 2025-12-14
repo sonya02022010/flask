@@ -1,0 +1,59 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1 {
+text-align: center;
+    padding: 20px;
+    background-color: #e74c3c; /* A more visually appealing red */
+    color: white;
+    margin-bottom: 20px;
+}
+
+p {
+    padding: 20px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+ul {
+    padding: 20px;
+    margin: 0;
+    background-color: white;
+    list-style-type: disc; /* Use 'disc' for a cleaner look */
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+img {
+    width: 100%;
+    max-width: 400px; /* Adjusted max-width */
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8em;
+    }
+
+    p {
+        padding: 15px;
+    }
+
+    ul {
+        padding: 15px;
+    }
+}
